@@ -15,4 +15,5 @@ Currently: SWE intern at **Mosa Tea**, running a production Square POS → AWS i
 
 **Systems:** CUDA
 
-[LinkedIn](https://linkedin.com/in/brandonluu42) · [Email](mailto:brandonluu.dev@gmail.com) 
+[LinkedIn](https://linkedin.com/in/brandonluu42) 
+brandonluu.dev@gmail.com
