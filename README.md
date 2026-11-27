@@ -10,7 +10,9 @@ Currently: SWE intern at **Mosa Tea**, running a production Square POS → AWS i
 **Languages:** Python · Go · TypeScript · C++ · SQL
 
 **Backend & Cloud:** FastAPI · AWS (Lambda, SQS, ECS, API Gateway, DynamoDB, CloudWatch) · Terraform · PostgreSQL
+
 **Frontend:** Next.js · React
+
 **AI:** LangGraph · LangChain · LangSmith · RAG
 
 **Systems:** CUDA
